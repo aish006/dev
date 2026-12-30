@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Us | Dev Construction Company</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+}
+
+:root {
+    --navy: #101b2b;
+    --gold: #c99b54;
+    --blue: #087de5;
+    --light: #f7f8fa;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+/* TOP BAR */
+
+.top {
+    background: #101820;
+    padding: 12px 0 !important;
+    color: white;
+}
+
+.top .text {
+    color: white;
+    font-size: 13px;
+}
+
+.social-media a {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #46515e;
+    border-radius: 50%;
+    color: #087de5;
+    margin: 0 5px;
+    transition: .3s;
+}
+
+.social-media a:hover {
+    background: var(--gold);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.top .btn {
+    background: var(--gold);
+    border: 1px solid var(--gold);
+    color: white;
+    font-weight: 700;
+    padding: 12px 25px;
+    border-radius: 0;
+}
+
+/* BRAND HEADER */
+
+.brand-header {
+    background: #fff;
+    padding: 25px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.brand-header .row {
+    align-items: center;
+}
+
+.brand-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 800;
+    color: #101820;
+    line-height: 1;
+    display: inline-block;
+}
+
+.brand-logo small {
+    display: block;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.header-info {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.header-info .icon {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    border-radius: 50%;
+    background: #f7f2e9;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    transition: .3s;
+}
+
+.header-info:hover .icon {
+    background: var(--gold);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.header-info strong {
+    display: block;
+    color: #101820;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.header-info p {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+#ftco-navbar {
+    background: #101820 !important;
+    position: relative !important;
+    top: auto !important;
+    z-index: 100;
+    padding: 0;
+    margin: 0;
+}
+
+#ftco-navbar .container {
+    min-height: 70px;
+}
+
+#ftco-navbar .navbar-nav .nav-link {
+    color: #fff !important;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 25px 19px;
+    transition: .3s;
+}
+
+#ftco-navbar .navbar-nav .nav-link:hover,
+#ftco-navbar .nav-item.active .nav-link {
+    background: var(--gold);
+    color: white !important;
+}
+
+#ftco-navbar .btn-custom {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 12px 22px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+#ftco-navbar .btn-custom:hover {
+    background: var(--gold);
+    color: white;
+}
+
+.navbar-toggler {
+    color: white !important;
+}
+
+/* CONTACT HERO */
+
+.contact-hero {
+    min-height: 490px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, rgba(8,18,31,.94), rgba(8,18,31,.62)),
+    url('images/bg_2.jpg') center/cover no-repeat;
+    overflow: hidden;
+}
+
+.contact-hero:after {
+    content: "";
+    position: absolute;
+    right: -100px;
+    bottom: -160px;
+    width: 450px;
+    height: 450px;
+    border: 70px solid rgba(201,155,84,.15);
+    border-radius: 50%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    padding: 90px 0;
+}
+
+.hero-label {
+    color: var(--gold);
+    font-weight: 800;
+    letter-spacing: 4px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero-content h1 span {
+    color: #e5bc78;
+}
+
+.hero-content p {
+    color: #e0e4e9;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 620px;
+}
+
+.hero-line {
+    width: 65px;
+    height: 4px;
+    background: var(--gold);
+    margin-bottom: 25px;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading span {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-top: 15px;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* CONTACT CARDS */
+
+.contact-section {
+    padding: 100px 0;
+    background: #f7f8fa;
+}
+
+.contact-card {
+    background: white;
+    padding: 38px 25px;
+    text-align: center;
+    height: 100%;
+    min-height: 245px;
+    border: 1px solid #eee;
+    box-shadow: 0 10px 35px rgba(0,0,0,.04);
+    transition: .4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-card:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: var(--gold);
+    transition: .4s;
+}
+
+.contact-card:hover:after {
+    width: 100%;
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(0,0,0,.10);
+}
+
+.contact-icon {
+    width: 75px;
+    height: 75px;
+    background: #f7f2e9;
+    color: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 22px;
+    font-size: 28px;
+    transition: .4s;
+}
+
+.contact-card:hover .contact-icon {
+    background: var(--gold);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.contact-card h3 {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+.contact-card a {
+    color: #b1833c;
+    font-weight: 700;
+}
+
+/* ENQUIRY SECTION */
+
+.enquiry-section {
+    padding: 100px 0;
+    background: white;
+}
+
+.enquiry-intro {
+    padding: 25px 35px 25px 0;
+}
+
+.enquiry-intro .small-title {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.enquiry-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 800;
+    color: var(--navy);
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.enquiry-intro h2 span {
+    color: var(--gold);
+}
+
+.enquiry-intro p {
+    color: #777;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.enquiry-benefit {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+    gap: 15px;
+}
+
+.enquiry-benefit i {
+    width: 42px;
+    height: 42px;
+    background: #f7f2e9;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.enquiry-benefit strong {
+    color: var(--navy);
+    font-size: 14px;
+}
+
+/* FORM */
+
+.enquiry-form {
+    padding: 45px;
+    background: #f7f8fa;
+    border-top: 5px solid var(--gold);
+    box-shadow: 0 15px 45px rgba(0,0,0,.07);
+}
+
+.enquiry-form h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.enquiry-form .form-subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.enquiry-form .form-control {
+    height: 53px;
+    border: 1px solid #e1e1e1;
+    border-radius: 0;
+    background: white;
+    padding: 12px 16px;
+    font-size: 14px;
+    margin-bottom: 18px;
+    box-shadow: none;
+}
+
+.enquiry-form textarea.form-control {
+    height: 125px;
+    resize: vertical;
+}
+
+.enquiry-form .form-control:focus {
+    border-color: var(--gold);
+}
+
+.submit-btn {
+    background: var(--gold);
+    color: white;
+    border: none;
+    padding: 16px 30px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    width: 100%;
+    transition: .3s;
+}
+
+.submit-btn:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+}
+
+/* MAP */
+
+.map-section {
+    padding: 80px 0 100px;
+    background: #f7f8fa;
+}
+
+.map-frame {
+    width: 100%;
+    height: 420px;
+    border: 0;
+    box-shadow: 0 15px 35px rgba(0,0,0,.10);
+}
+
+/* CTA */
+
+.contact-cta {
+    background: var(--navy);
+    padding: 65px 0;
+    text-align: center;
+}
+
+.contact-cta h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.contact-cta p {
+    color: #c7cbd1;
+    margin: 15px 0 25px;
+}
+
+.contact-cta a {
+    display: inline-block;
+    background: var(--gold);
+    color: white;
+    padding: 15px 30px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.contact-cta a:hover {
+    background: white;
+    color: var(--navy);
+}
+
+/* FOOTER */
+
+.ftco-footer {
+    background: #0c1420;
+    padding-top: 75px;
+    color: #c5c9cf;
+}
+
+.ftco-footer h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.ftco-footer p,
+.ftco-footer li {
+    color: #aab0b9;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.ftco-footer a {
+    color: #aab0b9;
+    transition: .3s;
+}
+
+.ftco-footer a:hover {
+    color: var(--gold);
+    padding-left: 4px;
+}
+
+.ftco-footer .footer-social a {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    background: #1d2a3b;
+    color: white;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    margin-right: 8px;
+}
+
+.footer-bottom {
+    background: #080e17;
+    padding: 22px 0;
+    text-align: center;
+    color: #9299a3;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:991px) {
+    .brand-header .header-info {
+        margin-top: 20px;
+    }
+
+    #ftco-navbar .navbar-nav .nav-link {
+        padding: 15px;
+    }
+
+    .enquiry-intro {
+        padding: 0 0 35px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+}
+
+@media(max-width:767px) {
+    .brand-header {
+        padding: 25px 0;
+    }
+
+    .brand-logo {
+        font-size: 40px;
+    }
+
+    .header-info {
+        margin-top: 22px;
+    }
+
+    .contact-hero {
+        min-height: 420px;
+    }
+
+    .hero-content {
+        padding: 65px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .section-heading h2,
+    .enquiry-intro h2 {
+        font-size: 32px;
+    }
+
+    .contact-section,
+    .enquiry-section {
+        padding: 65px 0;
+    }
+
+    .enquiry-form {
+        padding: 28px 20px;
+    }
+
+    .map-frame {
+        height: 300px;
+    }
+
+    .contact-cta h2 {
+        font-size: 29px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top py-1">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-4 text-center text-md-left">
+                <span class="fa fa-paper-plane"></span>
+                <span class="text ml-2">Bangalore | Construction & Interiors</span>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <div class="social-media">
+                    <p class="mb-0">
+                        <a href="#" class="d-inline-flex align-items-center justify-content-center">
+                            <span class="fa fa-facebook"></span>
+                        </a>
+                        <a href="#" class="d-inline-flex align-items-center justify-content-center">
+                            <span class="fa fa-instagram"></span>
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 text-center text-md-right mt-2 mt-md-0">
+                <a href="#enquiry" class="btn">INQUIRE NOW</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- BRAND HEADER -->
+
+<div class="brand-header">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-4 d-flex align-items-center">
+                <a href="index.html" class="brand-logo">
+                    DEV
+                    <small>CONSTRUCTION COMPANY</small>
+                </a>
+            </div>
+
+            <div class="col-md-4">
+                <div class="header-info">
+                    <div class="icon">
+                        <i class="fa fa-phone"></i>
+                    </div>
+                    <div>
+                        <strong>Free Call</strong>
+                        <p>Contact our team</p>
+                        <p>+91 831 731 5547</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="header-info">
+                    <div class="icon">
+                        <i class="fa fa-map-marker"></i>
+                    </div>
+                    <div>
+                        <strong>Our Location</strong>
+                        <p>Bangalore</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar navbar-expand-lg navbar-dark ftco-navbar-light" id="ftco-navbar">
+    <div class="container">
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav">
+            <span class="fa fa-bars"></span> Menu
+        </button>
+
+        <div class="collapse navbar-collapse" id="ftco-nav">
+
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">ABOUT</a>
+                </li>
+                <li class="nav-item">
+                    <a href="services.html" class="nav-link">SERVICES</a>
+                </li>
+                <li class="nav-item">
+                    <a href="project.html" class="nav-link">PROJECTS</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="contact.html" class="nav-link">CONTACT</a>
+                </li>
+            </ul>
+
+            <a href="#enquiry" class="btn-custom">INQUIRE NOW</a>
+
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="contact-hero">
+
+    <div class="container">
+        <div class="hero-content">
+
+            <div class="hero-line"></div>
+
+            <span class="hero-label">LET'S BUILD SOMETHING GREAT</span>
+
+            <h1>
+                Every Great Project<br>
+                Begins With A <span>Conversation.</span>
+            </h1>
+
+            <p>
+                Have a construction, renovation or interior design project
+                in mind? Connect with our team and let's turn your vision
+                into a thoughtfully designed reality.
+            </p>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- CONTACT CARDS -->
+
+<section class="contact-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>GET IN TOUCH</span>
+            <h2>We Are Here To Help</h2>
+            <p>
+                Reach out to us through any of the following channels.
+                Our team would be happy to discuss your project.
+            </p>
+        </div>
+
+        <div class="row">
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="fa fa-phone"></i>
+                    </div>
+
+                    <h3>Call Our Team</h3>
+
+                    <p>Speak directly with our team.</p>
+
+                    <a href="tel:8317315547">8317315547</a>
+
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="fa fa-envelope"></i>
+                    </div>
+
+                    <h3>Email Us</h3>
+
+                    <p>Send your project requirements.</p>
+
+                    <a href="mailto:info@royalearch.com">Email Our Team</a>
+
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="fa fa-map-marker"></i>
+                    </div>
+
+                    <h3>Our Location</h3>
+
+                    <p>Serving residential and commercial clients.</p>
+
+                    <a href="#location">Bangalore, Karnataka</a>
+
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="contact-card">
+
+                    <div class="contact-icon">
+                        <i class="fa fa-whatsapp"></i>
+                    </div>
+
+                    <h3>WhatsApp Us</h3>
+
+                    <p>Discuss your project conveniently.</p>
+
+                    <a href="https://wa.me/8317315547" target="_blank">
+                        Start A Chat
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ENQUIRY FORM -->
+
+<section class="enquiry-section" id="enquiry">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-5">
+
+                <div class="enquiry-intro">
+
+                    <span class="small-title">START YOUR JOURNEY</span>
+
+                    <h2>
+                        Let's Discuss Your
+                        <span>Next Project.</span>
+                    </h2>
+
+                    <p>
+                        Whether you are planning a new home, renovating
+                        an existing property or creating a beautiful
+                        interior, we are ready to understand your ideas
+                        and help you take the next step.
+                    </p>
+
+                    <div class="enquiry-benefit">
+                        <i class="fa fa-check"></i>
+                        <strong>Personalised Project Discussion</strong>
+                    </div>
+
+                    <div class="enquiry-benefit">
+                        <i class="fa fa-check"></i>
+                        <strong>Professional Guidance</strong>
+                    </div>
+
+                    <div class="enquiry-benefit">
+                        <i class="fa fa-check"></i>
+                        <strong>Construction & Interior Solutions</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-7">
+
+                <div class="enquiry-form">
+
+                    <h3>Send Us An Enquiry</h3>
+
+                    <p class="form-subtitle">
+                        Tell us a little about your project.
+                    </p>
+
+                    <form action="https://formsubmit.co/YOUR_EMAIL_ADDRESS" method="POST">
+
+                        <input type="hidden" name="_subject" value="New Website Enquiry - Dev Construction">
+
+                        <input type="hidden" name="_captcha" value="false">
+
+                        <input type="hidden" name="_template" value="table">
+
+                        <div class="row">
+
+                            <div class="col-md-6">
+                                <input
+                                    type="text"
+                                    name="Name"
+                                    class="form-control"
+                                    placeholder="Your Full Name"
+                                    required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input
+                                    type="tel"
+                                    name="Phone"
+                                    class="form-control"
+                                    placeholder="Phone Number"
+                                    pattern="[0-9+\-\s]{10,15}"
+                                    required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input
+                                    type="email"
+                                    name="Email"
+                                    class="form-control"
+                                    placeholder="Email Address"
+                                    required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <select name="Service" class="form-control" required>
+                                    <option value="">Select Your Service</option>
+                                    <option>Home Construction</option>
+                                    <option>Home Renovation</option>
+                                    <option>Interior Design</option>
+                                    <option>Architecture & Design</option>
+                                    <option>Home Extension</option>
+                                    <option>Commercial Construction</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-12">
+                                <textarea
+                                    name="Message"
+                                    class="form-control"
+                                    placeholder="Tell us about your project..."
+                                    required></textarea>
+                            </div>
+
+                            <div class="col-md-12">
+                                <button type="submit" class="submit-btn">
+                                    SUBMIT YOUR ENQUIRY
+                                    <i class="fa fa-arrow-right ml-2"></i>
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LOCATION -->
+
+<section class="map-section" id="location">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>FIND US</span>
+            <h2>Our Location</h2>
+            <p>We are based in Bangalore, Karnataka.</p>
+        </div>
+
+        <iframe
+            class="map-frame"
+            src="https://www.google.com/maps?q=12.8798535,77.5531793&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="contact-cta">
+
+    <div class="container">
+
+        <h2>Have A Project In Mind?</h2>
+
+        <p>
+            Let's create spaces that reflect your vision and aspirations.
+        </p>
+
+        <a href="https://wa.me/919036040439" target="_blank">
+            <i class="fa fa-whatsapp mr-2"></i>
+            CONNECT WITH OUR TEAM
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="ftco-footer">
+
+    <div class="container mb-5">
+
+        <div class="row">
+
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="ftco-footer-widget">
+
+                    <h2>DEV Construction</h2>
+
+                    <p>
+                        Building spaces with thoughtful planning,
+                        quality workmanship and a commitment to
+                        creating lasting value.
+                    </p>
+
+                    <div class="footer-social mt-4">
+
+                        <a href="#"><i class="fa fa-facebook"></i></a>
+
+                        <a href="#"><i class="fa fa-instagram"></i></a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-2 col-md-6 mb-4">
+
+                <div class="ftco-footer-widget">
+
+                    <h2>Quick Links</h2>
+
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="project.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- GOOGLE MAP LOCATION -->
+
+<div class="col-lg-3 col-md-6 mb-4">
+
+    <div class="ftco-footer-widget">
+
+        <h2>Our Location</h2>
+
+        <p style="color:#c5c5c5; margin-bottom:15px;">
+            Visit us in Bangalore. Find our location on Google Maps.
+        </p>
+
+        <div style="
+            border:3px solid #c99b54;
+            border-radius:8px;
+            overflow:hidden;
+            box-shadow:0 8px 25px rgba(0,0,0,0.2);
+            transition:0.3s;
+        ">
+
+            <iframe
+                src="https://www.google.com/maps?q=Bangalore,Karnataka&output=embed"
+                width="100%"
+                height="200"
+                style="border:0; display:block;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Bangalore+Karnataka"
+           target="_blank"
+           style="
+           display:inline-block;
+           margin-top:15px;
+           color:#c99b54;
+           font-weight:600;
+           font-size:13px;
+           ">
+            <i class="fa fa-map-marker"></i>
+            View on Google Maps →
+        </a>
+
+    </div>
+
+</div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+
+                <div class="ftco-footer-widget">
+
+                    <h2>Contact Details</h2>
+
+                    <ul class="list-unstyled">
+
+                        <li>
+                            <i class="fa fa-map-marker mr-2"></i>
+                            Bangalore, Karnataka
+                        </li>
+
+                        <li>
+                            <a href="tel:8317315547">
+                                <i class="fa fa-phone mr-2"></i>
+                                 8317315547
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="mailto:info@royalearch.com">
+                                <i class="fa fa-envelope mr-2"></i>
+                                Email Us
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container">
+            Copyright &copy; <script>document.write(new Date().getFullYear());</script>
+            Dev Construction Company. All Rights Reserved.
+        </div>
+    </div>
+
+</footer>
+
+<!-- SCRIPTS -->
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery-migrate-3.0.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/jquery.waypoints.min.js"></script>
+<script src="js/jquery.stellar.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/jquery.magnific-popup.min.js"></script>
+<script src="js/jquery.animateNumber.min.js"></script>
+<script src="js/scrollax.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
+```

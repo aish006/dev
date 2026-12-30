@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | Dev Construction Company</title>
+
+<meta name="description" content="Learn about Dev Construction Company, our vision, mission, civil workforce, construction expertise and commitment to quality in Bangalore.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================= GENERAL ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --blue:#007bff;
+    --navy:#071c35;
+    --dark:#10243a;
+    --light:#eef6ff;
+    --white:#ffffff;
+    --grey:#58697c;
+    --sky:#39b6ff;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',Arial,sans-serif;
+    color:var(--dark);
+    background:#ffffff;
+    line-height:1.7;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+.container{
+    width:90%;
+    max-width:1250px;
+    margin:auto;
+}
+
+section{
+    scroll-margin-top:90px;
+}
+
+.section{
+    padding:85px 0;
+}
+
+.tag{
+    display:inline-block;
+    color:var(--blue);
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:12px;
+}
+
+.heading{
+    font-size:clamp(32px,4vw,48px);
+    line-height:1.25;
+    color:var(--navy);
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+p{
+    color:var(--grey);
+    margin-bottom:16px;
+    font-size:15px;
+}
+
+.section-title{
+    text-align:center;
+    max-width:780px;
+    margin:0 auto 45px;
+}
+
+.line{
+    width:75px;
+    height:4px;
+    background:linear-gradient(90deg,var(--blue),var(--sky));
+    border-radius:10px;
+    margin:15px 0 22px;
+}
+
+.section-title .line{
+    margin:15px auto 22px;
+}
+
+/* ================= NAVIGATION ================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:white;
+    box-shadow:0 4px 20px rgba(0,0,0,.08);
+}
+
+.navbar{
+    min-height:82px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.brand{
+    font-size:32px;
+    font-weight:800;
+    color:var(--blue);
+    line-height:1.1;
+}
+
+.brand small{
+    display:block;
+    font-size:11px;
+    color:var(--navy);
+    font-weight:600;
+    letter-spacing:1.5px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav-links a{
+    position:relative;
+    font-size:14px;
+    font-weight:600;
+    transition:color .3s;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0;
+    height:3px;
+    border-radius:5px;
+    background:var(--blue);
+    transition:width .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    color:var(--blue);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after{
+    width:100%;
+}
+
+.menu-toggle{
+    display:none;
+    background:var(--blue);
+    color:white;
+    border:0;
+    border-radius:8px;
+    padding:8px 14px;
+    font-size:22px;
+    cursor:pointer;
+}
+
+/* ================= HERO SECTION ================= */
+
+.about-hero{
+    position:relative;
+    min-height:440px;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    color:white;
+
+    background:
+    linear-gradient(
+        100deg,
+        rgba(4,19,38,.96),
+        rgba(7,42,83,.78),
+        rgba(0,80,150,.35)
+    ),
+    url('images/bg_2.jpg') center center/cover;
+}
+
+.about-hero::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:6px;
+    background:linear-gradient(
+        90deg,
+        #007bff,
+        #00c6ff,
+        #007bff
+    );
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    padding:70px 0;
+}
+
+.hero-badge{
+    display:inline-block;
+    padding:8px 20px;
+    border-radius:30px;
+    background:rgba(0,123,255,.2);
+    border:1px solid rgba(255,255,255,.4);
+    color:#d9edff;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+.hero-content h1{
+    font-size:clamp(48px,7vw,85px);
+    line-height:1.1;
+    color:white;
+    font-weight:800;
+    margin-bottom:18px;
+}
+
+.hero-content h1 span{
+    color:#54baff;
+}
+
+.hero-content p{
+    color:#e2edff;
+    max-width:620px;
+    font-size:17px;
+}
+
+.breadcrumb{
+    display:flex;
+    gap:12px;
+    align-items:center;
+    margin-top:25px;
+    color:#c8e2ff;
+    font-size:14px;
+}
+
+.breadcrumb a:hover{
+    color:white;
+}
+
+/* ================= COMPANY INTRODUCTION ================= */
+
+.intro-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.intro-image{
+    position:relative;
+    padding:0 20px 20px 0;
+}
+
+.intro-image::before{
+    content:"";
+    position:absolute;
+    top:20px;
+    left:20px;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+        135deg,
+        var(--blue),
+        var(--sky)
+    );
+    border-radius:20px;
+}
+
+.intro-image img{
+    position:relative;
+    width:100%;
+    height:440px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:transform .5s ease;
+}
+
+.intro-image:hover img{
+    transform:translateY(-8px);
+}
+
+.image-label{
+    position:absolute;
+    bottom:38px;
+    left:18px;
+    padding:14px 20px;
+    background:var(--navy);
+    color:white;
+    border-left:4px solid var(--sky);
+    border-radius:0 10px 10px 0;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.image-label strong{
+    display:block;
+    font-size:18px;
+}
+
+.image-label span{
+    font-size:12px;
+    color:#b9d8ff;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    padding:14px 28px;
+    background:var(--blue);
+    color:white;
+    font-weight:600;
+    border-radius:8px;
+    transition:all .3s ease;
+    margin-top:10px;
+}
+
+.btn:hover{
+    background:var(--navy);
+    color:white;
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(0,123,255,.3);
+}
+
+.btn span{
+    transition:transform .3s;
+}
+
+.btn:hover span{
+    transform:translateX(6px);
+}
+
+/* ================= STATISTICS ================= */
+
+.stats-section{
+    background:linear-gradient(
+        120deg,
+        #071c35,
+        #0a3565,
+        #071c35
+    );
+    padding:55px 0;
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.stat-card{
+    text-align:center;
+    padding:25px 15px;
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:15px;
+    background:rgba(255,255,255,.05);
+    transition:all .35s ease;
+}
+
+.stat-card:hover{
+    background:rgba(0,123,255,.25);
+    transform:translateY(-8px);
+    border-color:#49b5ff;
+}
+
+.stat-card strong{
+    display:block;
+    font-size:clamp(36px,5vw,60px);
+    line-height:1.3;
+    color:#55baff;
+    font-weight:800;
+}
+
+.stat-card span{
+    font-size:15px;
+    color:#e1eeff;
+}
+
+/* ================= VISION MISSION VALUES ================= */
+
+.values-section{
+    background:#f1f7ff;
+    position:relative;
+}
+
+.values-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.value-card{
+    position:relative;
+    background:white;
+    border:1px solid #dce8f5;
+    border-radius:18px;
+    padding:35px 28px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(10,40,80,.06);
+    transition:all .4s ease;
+}
+
+.value-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:5px;
+    background:linear-gradient(
+        90deg,
+        var(--blue),
+        var(--sky)
+    );
+}
+
+.value-card:hover{
+    transform:translateY(-12px);
+    background:var(--navy);
+    border-color:var(--blue);
+    box-shadow:0 20px 35px rgba(0,75,160,.2);
+}
+
+.value-icon{
+    width:65px;
+    height:65px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#e5f1ff;
+    color:var(--blue);
+    border-radius:18px;
+    font-size:28px;
+    font-weight:800;
+    margin-bottom:22px;
+    transition:all .4s;
+}
+
+.value-card:hover .value-icon{
+    background:var(--blue);
+    color:white;
+    transform:rotate(-8deg);
+}
+
+.value-card h3{
+    font-size:24px;
+    color:var(--navy);
+    margin-bottom:12px;
+    transition:color .3s;
+}
+
+.value-card:hover h3{
+    color:white;
+}
+
+.value-card:hover p{
+    color:#d4e6ff;
+}
+
+/* ================= WORKFORCE SECTION ================= */
+
+.workforce-section{
+    background:white;
+}
+
+.workforce-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:55px;
+}
+
+.workforce-photo{
+    position:relative;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.workforce-photo img{
+    width:100%;
+    height:430px;
+    object-fit:cover;
+    transition:transform .6s ease;
+}
+
+.workforce-photo:hover img{
+    transform:scale(1.08);
+}
+
+.workforce-overlay{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    padding:25px;
+    color:white;
+    background:linear-gradient(
+        transparent,
+        rgba(4,19,38,.95)
+    );
+}
+
+.workforce-overlay strong{
+    display:block;
+    font-size:32px;
+    color:#55baff;
+}
+
+.workforce-overlay span{
+    font-size:14px;
+}
+
+.strength-list{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin:25px 0;
+}
+
+.strength-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:14px 18px;
+    background:#f1f7ff;
+    border-left:4px solid var(--blue);
+    border-radius:0 10px 10px 0;
+    font-weight:600;
+    transition:all .3s ease;
+}
+
+.strength-item:hover{
+    background:var(--blue);
+    color:white;
+    transform:translateX(8px);
+}
+
+.check{
+    font-size:20px;
+    color:var(--blue);
+}
+
+.strength-item:hover .check{
+    color:white;
+}
+
+/* ================= OUR EXPERTISE ================= */
+
+.expertise-section{
+    background:var(--navy);
+    color:white;
+}
+
+.expertise-section .heading{
+    color:white;
+}
+
+.expertise-section .tag{
+    color:#55baff;
+}
+
+.expertise-section .section-title p{
+    color:#c8dcf5;
+}
+
+.expertise-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:18px;
+}
+
+.expertise-card{
+    padding:25px 16px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:15px;
+    background:rgba(255,255,255,.05);
+    transition:all .35s ease;
+}
+
+.expertise-card:hover{
+    transform:translateY(-10px);
+    background:var(--blue);
+    border-color:var(--sky);
+}
+
+.expertise-card .number{
+    display:block;
+    font-size:30px;
+    color:#65bdff;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.expertise-card:hover .number{
+    color:white;
+}
+
+.expertise-card h3{
+    font-size:16px;
+    line-height:1.5;
+}
+
+/* ================= OUR APPROACH ================= */
+
+.approach-section{
+    background:#f5f9ff;
+}
+
+.approach-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+}
+
+.approach-card{
+    position:relative;
+    background:white;
+    padding:30px 22px;
+    border-radius:15px;
+    border:1px solid #dce8f5;
+    text-align:center;
+    transition:all .35s ease;
+}
+
+.approach-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,80,160,.15);
+    border-color:var(--blue);
+}
+
+.step-number{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--blue);
+    color:white;
+    font-weight:800;
+    font-size:20px;
+    margin:0 auto 18px;
+    transition:all .3s;
+}
+
+.approach-card:hover .step-number{
+    background:var(--navy);
+    transform:scale(1.12);
+}
+
+.approach-card h3{
+    font-size:19px;
+    color:var(--navy);
+    margin-bottom:10px;
+}
+
+.approach-card p{
+    font-size:14px;
+    margin:0;
+}
+
+/* ================= CONTACT BANNER ================= */
+
+.contact-banner{
+    position:relative;
+    padding:75px 0;
+    text-align:center;
+    color:white;
+    background:linear-gradient(
+        120deg,
+        #0065d5,
+        #007bff,
+        #00a8ed
+    );
+    overflow:hidden;
+}
+
+.contact-banner::before{
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    border:35px solid rgba(255,255,255,.08);
+    border-radius:50%;
+    top:-130px;
+    left:-70px;
+}
+
+.contact-banner h2{
+    position:relative;
+    font-size:clamp(32px,4vw,48px);
+    margin-bottom:12px;
+    color:white;
+}
+
+.contact-banner p{
+    color:#eaf4ff;
+    max-width:650px;
+    margin:0 auto 18px;
+}
+
+.contact-banner .btn{
+    background:white;
+    color:var(--blue);
+    border-radius:30px;
+}
+
+.contact-banner .btn:hover{
+    background:var(--navy);
+    color:white;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#051426;
+    color:white;
+    padding:40px 0 20px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+    padding-bottom:25px;
+}
+
+footer h3{
+    font-size:23px;
+    margin-bottom:10px;
+}
+
+footer p{
+    color:#b7cbe3;
+    font-size:14px;
+}
+
+.footer-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.footer-links a{
+    color:#c5d8ee;
+    font-size:14px;
+    transition:color .3s;
+}
+
+.footer-links a:hover{
+    color:#55baff;
+}
+
+.copyright{
+    border-top:1px solid rgba(255,255,255,.15);
+    padding-top:18px;
+    text-align:center;
+    font-size:13px;
+    color:#a9bdd5;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+    .nav-links{
+        gap:15px;
+    }
+
+    .intro-grid,
+    .workforce-grid{
+        gap:30px;
+    }
+
+    .expertise-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .approach-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .navbar{
+        flex-wrap:wrap;
+        padding:15px 0;
+    }
+
+    .nav-links{
+        display:none;
+        width:100%;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:18px;
+        padding:15px 0;
+    }
+
+    .nav-links.open{
+        display:flex;
+    }
+
+    .about-hero{
+        min-height:330px;
+    }
+
+    .section{
+        padding:50px 0;
+    }
+
+    .intro-grid,
+    .workforce-grid,
+    .values-grid,
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .intro-image img,
+    .workforce-photo img{
+        height:300px;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+        gap:15px;
+    }
+
+    .expertise-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero-content{
+        padding:45px 0;
+    }
+}
+
+@media(max-width:480px){
+
+    .approach-grid,
+    .expertise-grid{
+        grid-template-columns:1fr;
+    }
+
+    .brand{
+        font-size:26px;
+    }
+
+    .hero-content p{
+        font-size:15px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce){
+
+    *,
+    *::before,
+    *::after{
+        scroll-behavior:auto!important;
+        transition:none!important;
+        animation:none!important;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="container navbar">
+
+        <a href="index.html" class="brand">
+            DEV
+            <small>CONSTRUCTION COMPANY</small>
+        </a>
+
+        <button
+            class="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            onclick="toggleMenu(this)">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html" class="active">
+                About Us
+            </a>
+
+            <a href="services.html">Services</a>
+
+            <a href="project.html">Projects</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="about-hero">
+
+    <div class="container hero-content">
+
+        <div class="hero-badge">
+            KNOW OUR COMPANY
+        </div>
+
+        <h1>
+            About <span>Us</span>
+        </h1>
+
+        <p>
+            Building strong foundations, creating
+            meaningful spaces and transforming
+            construction dreams into reality.
+        </p>
+
+        <div class="breadcrumb">
+
+            <a href="index.html">Home</a>
+
+            <span> / </span>
+
+            <span>About Us</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= COMPANY STORY ================= -->
+
+<section class="section">
+
+    <div class="container intro-grid">
+
+        <div class="intro-image">
+
+            <img
+                src="about.jpeg"
+                alt="Dev Construction Company">
+
+            <div class="image-label">
+
+                <strong>Dev Construction</strong>
+
+                <span>Building with purpose</span>
+
+            </div>
+
+        </div>
+
+        <div class="intro-content">
+
+            <span class="tag">
+                Who We Are
+            </span>
+
+            <h2 class="heading">
+                More Than Just a Construction Company
+            </h2>
+
+            <div class="line"></div>
+
+            <p>
+                Dev Construction Company is a
+                Bangalore-based construction company
+                committed to delivering quality
+                construction, renovation and interior
+                solutions.
+            </p>
+
+            <p>
+                We believe that every successful
+                construction project begins with
+                strong planning, skilled manpower,
+                effective site management and a
+                clear understanding of client
+                requirements.
+            </p>
+
+            <p>
+                From building new homes to transforming
+                existing properties, our approach
+                combines practical construction
+                expertise with modern design and
+                professional execution.
+            </p>
+
+            <a href="services.html" class="btn">
+                Explore Our Services
+                <span>→</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= COMPANY STATISTICS ================= -->
+
+<section class="stats-section">
+
+    <div class="container stats-grid">
+
+        <div class="stat-card">
+
+            <strong>1,000+</strong>
+
+            <span>Civil Workforce</span>
+
+        </div>
+
+        <div class="stat-card">
+
+            <strong>5</strong>
+
+            <span>Core Service Areas</span>
+
+        </div>
+
+        <div class="stat-card">
+
+            <strong>Bangalore</strong>
+
+            <span>Our Service Location</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= VISION MISSION VALUES ================= -->
+
+<section class="section values-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="tag">
+                Our Foundation
+            </span>
+
+            <h2 class="heading">
+                What Drives Us
+            </h2>
+
+            <div class="line"></div>
+
+            <p>
+                Our vision, mission and core values
+                guide every decision we make and
+                every project we undertake.
+            </p>
+
+        </div>
+
+        <div class="values-grid">
+
+            <article class="value-card">
+
+                <div class="value-icon">
+                    01
+                </div>
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    To become a trusted construction
+                    partner recognised for quality
+                    workmanship, dependable execution
+                    and innovative building solutions.
+                </p>
+
+            </article>
+
+            <article class="value-card">
+
+                <div class="value-icon">
+                    02
+                </div>
+
+                <h3>Our Mission</h3>
+
+                <p>
+                    To deliver construction and
+                    renovation solutions through
+                    skilled manpower, effective
+                    planning, responsible site
+                    management and quality execution.
+                </p>
+
+            </article>
+
+            <article class="value-card">
+
+                <div class="value-icon">
+                    03
+                </div>
+
+                <h3>Our Values</h3>
+
+                <p>
+                    We believe in transparency,
+                    accountability, quality,
+                    teamwork, safety and respect
+                    for our clients and workforce.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= WORKFORCE ================= -->
+
+<section class="section workforce-section">
+
+    <div class="container workforce-grid">
+
+        <div class="workforce-photo">
+
+            <img
+                src="about (2).png"
+                alt="Civil construction workforce">
+
+            <div class="workforce-overlay">
+
+                <strong>1,000+</strong>
+
+                <span>Strong Civil Workforce</span>
+
+            </div>
+
+        </div>
+
+        <div>
+
+            <span class="tag">
+                Our Biggest Strength
+            </span>
+
+            <h2 class="heading">
+                People, Productivity &amp; Execution
+            </h2>
+
+            <div class="line"></div>
+
+            <p>
+                Our civil workforce is a key strength
+                of Dev Construction Company.
+                With a workforce of over 1,000 people,
+                we focus on supporting construction
+                activities through effective manpower
+                allocation and site coordination.
+            </p>
+
+            <p>
+                Our approach to site productivity
+                is centred around planning, teamwork,
+                resource management and continuous
+                monitoring of construction activities.
+            </p>
+
+            <div class="strength-list">
+
+                <div class="strength-item">
+
+                    <span class="check">✓</span>
+
+                    Skilled Civil Workforce
+
+                </div>
+
+                <div class="strength-item">
+
+                    <span class="check">✓</span>
+
+                    Efficient Site Coordination
+
+                </div>
+
+                <div class="strength-item">
+
+                    <span class="check">✓</span>
+
+                    High Site Productivity
+
+                </div>
+
+                <div class="strength-item">
+
+                    <span class="check">✓</span>
+
+                    Quality-Focused Execution
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= EXPERTISE ================= -->
+
+<section class="section expertise-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="tag">
+                Our Capabilities
+            </span>
+
+            <h2 class="heading">
+                Our Areas of Expertise
+            </h2>
+
+            <div class="line"></div>
+
+            <p>
+                Comprehensive construction and
+                design solutions under one roof.
+            </p>
+
+        </div>
+
+        <div class="expertise-grid">
+
+            <div class="expertise-card">
+
+                <span class="number">01</span>
+
+                <h3>Building Construction</h3>
+
+            </div>
+
+            <div class="expertise-card">
+
+                <span class="number">02</span>
+
+                <h3>Home Renovation</h3>
+
+            </div>
+
+            <div class="expertise-card">
+
+                <span class="number">03</span>
+
+                <h3>Interior Design</h3>
+
+            </div>
+
+            <div class="expertise-card">
+
+                <span class="number">04</span>
+
+                <h3>Home Extensions</h3>
+
+            </div>
+
+            <div class="expertise-card">
+
+                <span class="number">05</span>
+
+                <h3>Vastu Consultancy</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= OUR APPROACH ================= -->
+
+<section class="section approach-section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="tag">
+                How We Work
+            </span>
+
+            <h2 class="heading">
+                Our Construction Approach
+            </h2>
+
+            <div class="line"></div>
+
+            <p>
+                A structured approach to
+                understanding, planning and
+                executing construction projects.
+            </p>
+
+        </div>
+
+        <div class="approach-grid">
+
+            <div class="approach-card">
+
+                <div class="step-number">
+                    01
+                </div>
+
+                <h3>Understanding</h3>
+
+                <p>
+                    Understanding the client's
+                    requirements, expectations
+                    and project objectives.
+                </p>
+
+            </div>
+
+            <div class="approach-card">
+
+                <div class="step-number">
+                    02
+                </div>
+
+                <h3>Planning</h3>
+
+                <p>
+                    Planning resources, site
+                    activities and project
+                    execution requirements.
+                </p>
+
+            </div>
+
+            <div class="approach-card">
+
+                <div class="step-number">
+                    03
+                </div>
+
+                <h3>Execution</h3>
+
+                <p>
+                    Coordinating skilled
+                    teams and construction
+                    activities at the site.
+                </p>
+
+            </div>
+
+            <div class="approach-card">
+
+                <div class="step-number">
+                    04
+                </div>
+
+                <h3>Quality Review</h3>
+
+                <p>
+                    Reviewing workmanship,
+                    finishing and project
+                    requirements.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-banner">
+
+    <div class="container">
+
+        <h2>
+            Let's Build Together
+        </h2>
+
+        <p>
+            Have a construction, renovation
+            or interior design project in mind?
+            Connect with Dev Construction Company
+            to discuss your requirements.
+        </p>
+
+        <a href="contact.html" class="btn">
+
+            Contact Our Team
+
+            <span>→</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <h3>
+                    Dev Construction Company
+                </h3>
+
+                <p>
+                    Construction, Renovation,
+                    Interior Design, Home Extensions
+                    and Vastu Consultancy.
+                </p>
+
+                <p>
+                    Bangalore, Karnataka
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <div class="footer-links">
+
+                    <a href="index.html">Home</a>
+
+                    <a href="about.html">About Us</a>
+
+                    <a href="services.html">Services</a>
+
+                    <a href="project.html">Projects</a>
+
+                    <a href="contact.html">Contact</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © <span id="year"></span>
+            Dev Construction Company.
+            All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+function toggleMenu(button){
+
+    const nav = document.getElementById('navLinks');
+
+    nav.classList.toggle('open');
+
+    button.setAttribute(
+        'aria-expanded',
+        nav.classList.contains('open')
+    );
+
+}
+
+document.getElementById('year').textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+
+</html>

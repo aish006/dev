@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dev Construction | Construction & Interiors Bangalore</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="css/owl.carousel.min.css">
+<link rel="stylesheet" href="css/owl.theme.default.min.css">
+<link rel="stylesheet" href="css/magnific-popup.css">
+<link rel="stylesheet" href="css/flaticon.css">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+:root {
+    --dark: #171d25;
+    --dark2: #222b36;
+    --gold: #c99b54;
+    --gold-light: #e5c48c;
+    --cream: #f7f4ed;
+    --text: #646b73;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+h1,h2,h3,h4,h5 {
+    color: var(--dark);
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none !important;
+    transition: .3s ease;
+}
+
+/* =================================
+   TOP BAR
+================================= */
+
+.top {
+    background: var(--dark);
+    padding: 12px 0;
+    position: relative;
+    z-index: 20;
+}
+
+.top .text {
+    color: #fff;
+    font-size: 13px;
+}
+
+.top .fa-paper-plane {
+    color: var(--gold);
+    margin-right: 8px;
+}
+
+.social-media a {
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 50%;
+    color: white;
+    margin: 0 5px;
+}
+
+.social-media a:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
+    transform: translateY(-3px);
+}
+
+.btn-primary {
+    background: var(--gold) !important;
+    border: 1px solid var(--gold) !important;
+    color: var(--dark) !important;
+    font-weight: 700;
+    border-radius: 3px;
+    padding: 13px 26px !important;
+}
+
+.btn-primary:hover {
+    background: var(--dark) !important;
+    color: white !important;
+    border-color: var(--dark) !important;
+}
+
+/* =================================
+   BRAND HEADER
+================================= */
+
+.brand-header {
+    display: block !important;
+    position: relative !important;
+    width: 100%;
+    height: auto !important;
+    min-height: 145px;
+    padding: 27px 0;
+    background: #fff;
+    z-index: 15;
+    clear: both;
+}
+
+.brand-header .row {
+    display: flex;
+    align-items: center;
+}
+
+.brand-name {
+    display: inline-block;
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--dark) !important;
+    letter-spacing: 2px;
+}
+
+.brand-name small {
+    display: block;
+    font-family: 'Roboto', sans-serif;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 800;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+.header-info {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.header-info .info-icon {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    border-radius: 50%;
+    background: var(--cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 23px;
+}
+
+.header-info p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #777;
+}
+
+.header-info strong {
+    display: block;
+    color: var(--dark);
+    font-size: 17px;
+    margin-bottom: 3px;
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+#ftco-navbar {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    width: 100%;
+    min-height: 75px;
+    background: var(--dark) !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    z-index: 10 !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,.12);
+}
+
+#ftco-navbar .container {
+    min-height: 75px;
+}
+
+#ftco-navbar .navbar-nav {
+    align-items: center;
+}
+
+#ftco-navbar .nav-link {
+    color: #fff !important;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 27px 20px !important;
+    position: relative;
+}
+
+#ftco-navbar .nav-link:after {
+    content: "";
+    position: absolute;
+    height: 3px;
+    width: 0;
+    bottom: 15px;
+    left: 20px;
+    background: var(--gold);
+    transition: .3s;
+}
+
+#ftco-navbar .nav-link:hover:after {
+    width: calc(100% - 40px);
+}
+
+#ftco-navbar .nav-link:hover {
+    color: var(--gold-light) !important;
+}
+
+#ftco-navbar .active .nav-link {
+    color: var(--gold-light) !important;
+}
+
+.btn-custom {
+    display: inline-block;
+    color: var(--gold-light) !important;
+    border: 1px solid var(--gold);
+    padding: 12px 23px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.btn-custom:hover {
+    background: var(--gold);
+    color: var(--dark) !important;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero-wrap {
+    position: relative;
+    width: 100%;
+    height: 650px !important;
+    min-height: 650px !important;
+    display: flex;
+    align-items: center;
+    background-size: cover !important;
+    background-position: center center !important;
+    overflow: hidden;
+    margin: 0 !important;
+}
+
+.hero-wrap .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(13,19,27,.92),
+        rgba(13,19,27,.72),
+        rgba(13,19,27,.30)
+    ) !important;
+}
+
+.hero-wrap .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content {
+    max-width: 690px;
+    padding: 50px 0;
+    animation: fadeUp 1s ease;
+}
+
+.hero-label {
+    color: var(--gold-light);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 800;
+    display: block;
+    margin-bottom: 22px;
+}
+
+.hero-wrap h1 {
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-wrap h1 span {
+    color: var(--gold-light);
+}
+
+.hero-wrap p {
+    color: #eee;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 600px;
+}
+
+.hero-wrap .btn {
+    margin-top: 20px;
+    margin-right: 12px;
+    padding: 16px 28px !important;
+}
+
+.btn-white {
+    background: #fff !important;
+    color: var(--dark) !important;
+    border: 1px solid white !important;
+}
+
+.btn-white:hover {
+    background: var(--gold) !important;
+    border-color: var(--gold) !important;
+}
+
+/* =================================
+   FEATURE BOXES
+   IMPORTANT: BELOW HERO IMAGE
+================================= */
+
+.ftco-services-2 {
+    position: relative !important;
+    display: block !important;
+    width: 100%;
+    margin-top: 0 !important;
+    padding: 65px 0 75px !important;
+    background: #f7f7f7;
+    z-index: 1 !important;
+}
+
+.ftco-services-2 .row {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.ftco-services-2 .feature-col {
+    padding: 12px;
+}
+
+.ftco-services-2 .services {
+    height: 100%;
+    min-height: 230px;
+    padding: 35px 28px;
+    background: #fff !important;
+    border: 1px solid #eee;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 10px 35px rgba(0,0,0,.07);
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    transition: .4s;
+}
+
+.ftco-services-2 .services:hover {
+    transform: translateY(-10px);
+    background: var(--dark) !important;
+    box-shadow: 0 18px 35px rgba(0,0,0,.15);
+}
+
+.ftco-services-2 .icon {
+    flex-shrink: 0;
+    width: 65px;
+    height: 65px;
+    background: var(--cream) !important;
+    color: var(--gold) !important;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.ftco-services-2 .services h3 {
+    color: var(--dark) !important;
+    font-size: 19px;
+    margin: 5px 0 13px;
+    transition: .3s;
+}
+
+.ftco-services-2 .services p {
+    color: #686868 !important;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+    transition: .3s;
+}
+
+.ftco-services-2 .services:hover h3 {
+    color: var(--gold-light) !important;
+}
+
+.ftco-services-2 .services:hover p {
+    color: #fff !important;
+}
+
+/* =================================
+   COMMON SECTIONS
+================================= */
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.subheading {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.heading-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+    line-height: 1.3;
+}
+
+.heading-section p {
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about-wrap {
+    width: 100%;
+    min-height: 480px;
+    background-size: cover !important;
+    background-position: center !important;
+    border-radius: 5px;
+    position: relative;
+    box-shadow: 18px 18px 0 var(--cream);
+    transition: .4s;
+}
+
+.about-wrap:hover {
+    transform: translateY(-8px);
+}
+
+.about-wrap .icon {
+    position: absolute;
+    right: -20px;
+    bottom: 30px;
+    width: 75px;
+    height: 75px;
+    background: var(--gold);
+    color: var(--dark);
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-content {
+    padding: 35px 0 35px 35px;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about-content h3 {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.about-content p {
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+/* =================================
+   INTRO BANNER
+================================= */
+
+.ftco-intro {
+    padding: 40px 0 80px;
+}
+
+.ftco-intro .img {
+    position: relative;
+    padding: 85px 30px;
+    background-size: cover !important;
+    background-position: center !important;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.ftco-intro .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(15,20,27,.85) !important;
+}
+
+.ftco-intro h2 {
+    position: relative;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+}
+
+.ftco-intro p {
+    position: relative;
+    color: #eee;
+    font-size: 16px;
+}
+
+/* =================================
+   SERVICES
+================================= */
+
+.bg-half-light {
+    background: var(--cream);
+}
+
+.services-wrap {
+    background: white;
+    height: 100%;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,.06);
+    transition: .4s;
+}
+
+.services-wrap:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.13);
+}
+
+.services-wrap .img {
+    height: 240px;
+    background-size: cover !important;
+    background-position: center !important;
+    transition: .5s;
+}
+
+.services-wrap:hover .img {
+    transform: scale(1.04);
+}
+
+.services-wrap .text {
+    padding: 30px;
+}
+
+.services-wrap .icon {
+    width: 60px;
+    height: 60px;
+    background: var(--gold);
+    color: var(--dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    border-radius: 5px;
+    margin-top: -60px;
+    margin-bottom: 22px;
+    position: relative;
+}
+
+.services-wrap h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.services-wrap p {
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 75px;
+}
+
+.services-wrap .btn-custom {
+    color: var(--dark) !important;
+    border: none;
+    border-bottom: 2px solid var(--gold);
+    padding: 0 0 7px;
+}
+
+/* =================================
+   WORKFORCE SECTION
+================================= */
+
+.ftco-counter {
+    background: var(--dark);
+    position: relative;
+    padding: 70px 0;
+}
+
+.ftco-counter .image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background-size: cover !important;
+    background-position: center !important;
+    opacity: .20;
+}
+
+.ftco-counter .heading-section {
+    position: relative;
+    padding: 40px;
+}
+
+.ftco-counter h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+}
+
+.ftco-counter h4,
+.ftco-counter p {
+    color: #ddd;
+    line-height: 1.9;
+}
+
+.ftco-counter .block-18 {
+    background: white;
+    margin: 12px;
+    padding: 28px;
+    border-radius: 5px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: .3s;
+}
+
+.ftco-counter .block-18:hover {
+    transform: translateX(8px);
+}
+
+.ftco-counter .block-18.bg-primary {
+    background: var(--gold) !important;
+}
+
+.ftco-counter .number {
+    font-size: 38px;
+    color: var(--dark);
+    font-weight: 900;
+}
+
+.ftco-counter .block-18 span {
+    display: block;
+    color: #555;
+    font-size: 14px;
+}
+
+/* =================================
+   PROJECT GALLERY
+================================= */
+
+.project {
+    background: white;
+    margin-bottom: 30px;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,.06);
+    transition: .4s;
+}
+
+.project:hover {
+    transform: translateY(-9px);
+}
+
+.project .img {
+    height: 260px;
+    background-size: cover !important;
+    background-position: center !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .4s;
+}
+
+.project .icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: .3s;
+}
+
+.project:hover .icon {
+    opacity: 1;
+}
+
+.project .text {
+    padding: 25px;
+}
+
+.project h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+.project p {
+    font-size: 13px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.ftco-footer {
+    background: var(--dark);
+    padding-top: 75px;
+    color: #bdc2c9;
+}
+
+.ftco-footer h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.ftco-footer p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.ftco-footer ul li {
+    margin-bottom: 13px;
+}
+
+.ftco-footer ul li a {
+    color: #bdc2c9;
+    font-size: 13px;
+}
+
+.ftco-footer ul li a:hover {
+    color: var(--gold);
+    padding-left: 5px;
+}
+
+.ftco-footer .fa-chevron-right {
+    color: var(--gold);
+}
+
+.ftco-footer-social a {
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,.1);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white !important;
+    margin-right: 8px;
+}
+
+.ftco-footer-social a:hover {
+    background: var(--gold);
+    color: var(--dark) !important;
+    transform: translateY(-4px);
+}
+
+.ftco-footer .bg-primary {
+    background: var(--gold) !important;
+    color: var(--dark);
+}
+
+.ftco-footer .bg-primary p {
+    color: var(--dark);
+}
+
+/* =================================
+   MODAL
+================================= */
+
+.modal-content {
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.modal-header {
+    background: var(--dark);
+    border: none;
+}
+
+.modal-header .close {
+    color: white;
+    opacity: 1;
+}
+
+.appointment-form h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.appointment-form .form-control {
+    height: 50px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 12px;
+    box-shadow: none;
+}
+
+.appointment-form textarea.form-control {
+    height: 110px;
+}
+
+.appointment-form .form-control:focus {
+    border-color: var(--gold);
+}
+
+/* =================================
+   ANIMATIONS
+================================= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+::selection {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media(max-width:991px) {
+
+    .brand-header {
+        padding: 25px 0;
+    }
+
+    .brand-header .row {
+        row-gap: 25px;
+    }
+
+    #ftco-navbar .navbar-nav {
+        align-items: flex-start;
+    }
+
+    #ftco-navbar .nav-link {
+        padding: 14px 10px !important;
+    }
+
+    #ftco-navbar .nav-link:after {
+        display: none;
+    }
+
+    .hero-wrap {
+        height: 580px !important;
+        min-height: 580px !important;
+    }
+
+    .hero-wrap h1 {
+        font-size: 48px;
+    }
+
+    .about-content {
+        padding: 40px 10px;
+    }
+
+    .ftco-services-2 {
+        padding: 45px 0 !important;
+    }
+}
+
+@media(max-width:767px) {
+
+    .brand-name {
+        font-size: 34px;
+    }
+
+    .brand-header .row {
+        display: block;
+    }
+
+    .header-info {
+        margin-top: 25px;
+    }
+
+    .hero-wrap {
+        height: 550px !important;
+        min-height: 550px !important;
+    }
+
+    .hero-wrap h1 {
+        font-size: 39px;
+    }
+
+    .hero-wrap p {
+        font-size: 14px;
+    }
+
+    .hero-wrap .btn {
+        margin-bottom: 10px;
+    }
+
+    .ftco-services-2 .services {
+        min-height: auto;
+        margin-bottom: 15px;
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .about-wrap {
+        min-height: 350px;
+    }
+
+    .heading-section h2 {
+        font-size: 30px;
+    }
+
+    .ftco-intro h2 {
+        font-size: 29px;
+    }
+
+    .ftco-counter .image-overlay {
+        width: 100%;
+    }
+}
+
+@media(max-width:480px) {
+
+    .hero-wrap h1 {
+        font-size: 33px;
+    }
+
+    .header-info .info-icon {
+        width: 52px;
+        height: 52px;
+        min-width: 52px;
+    }
+
+    .ftco-services-2 .services {
+        padding: 25px 20px;
+    }
+
+    .ftco-services-2 .icon {
+        width: 55px;
+        height: 55px;
+        font-size: 23px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top">
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-md-4 text-center text-md-left">
+<span class="fa fa-paper-plane"></span>
+<span class="text">Bangalore | Construction &amp; Interiors</span>
+</div>
+
+<div class="col-md-4 text-center">
+<div class="social-media">
+<a href="#"><span class="fa fa-facebook"></span></a>
+<a href="#"><span class="fa fa-instagram"></span></a>
+</div>
+</div>
+
+<div class="col-md-4 text-center text-md-right mt-2 mt-md-0">
+<a href="#" class="btn btn-primary" data-toggle="modal" data-target="#exampleModalCenter">INQUIRE NOW</a>
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- BRAND HEADER: ABOVE NAVIGATION -->
+
+<header class="brand-header">
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-lg-4 col-md-12">
+<a href="index.html" class="brand-name">
+DEV
+<small>CONSTRUCTION COMPANY</small>
+</a>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="header-info">
+<div class="info-icon">
+<span class="fa fa-phone"></span>
+</div>
+<p>
+<strong>Free Call</strong>
+Contact our team
+<br>
++91 831 731 5547
+</p>
+</div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+<div class="header-info">
+<div class="info-icon">
+<span class="fa fa-map-marker"></span>
+</div>
+<p>
+<strong>Our Location</strong>
+Bangalore
+</p>
+</div>
+</div>
+
+</div>
+</div>
+</header>
+
+
+<!-- NAVIGATION: SEPARATE FROM HEADER -->
+
+<nav class="navbar navbar-expand-lg navbar-dark" id="ftco-navbar">
+<div class="container">
+
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav">
+<span class="fa fa-bars"></span>
+<span style="color:white;"> MENU</span>
+</button>
+
+<div class="collapse navbar-collapse" id="ftco-nav">
+
+<ul class="navbar-nav mr-auto">
+
+<li class="nav-item active">
+<a href="index.html" class="nav-link">Home</a>
+</li>
+
+<li class="nav-item">
+<a href="about.html" class="nav-link">About</a>
+</li>
+
+<li class="nav-item">
+<a href="services.html" class="nav-link">Services</a>
+</li>
+
+<li class="nav-item">
+<a href="project.html" class="nav-link">Projects</a>
+</li>
+
+<li class="nav-item">
+<a href="contact.html" class="nav-link">Contact</a>
+</li>
+
+</ul>
+
+<a href="#" class="btn-custom" data-toggle="modal" data-target="#exampleModalCenter">
+Inquire Now
+</a>
+
+</div>
+</div>
+</nav>
+
+
+<!-- HERO IMAGE SECTION -->
+
+<section class="hero-wrap" style="background-image:url('bg_1.jpeg');">
+
+<div class="overlay"></div>
+
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-lg-8">
+<div class="hero-content">
+
+<span class="hero-label">Building Excellence Since Day One</span>
+
+<h1>
+Building Your<br>
+<span>Dream Spaces</span>
+</h1>
+
+<p>
+Dev Construction Company delivers construction, renovation, interior design, Vastu consultation and home extension services in Bangalore, backed by a 1,000+ civil workforce.
+</p>
+
+<a href="services.html" class="btn btn-primary">
+OUR SERVICES
+</a>
+
+<a href="contact.html" class="btn btn-white">
+REQUEST A QUOTE
+</a>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- THREE FEATURE BOXES: BELOW HERO IMAGE -->
+
+<section class="ftco-services-2">
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-4 col-md-6 feature-col">
+<div class="services">
+
+<div class="icon">
+<span class="fa fa-building"></span>
+</div>
+
+<div class="media-body">
+<h3>Quality Construction</h3>
+<p>
+From planning to execution, our team focuses on quality, coordination and efficient site operations.
+</p>
+</div>
+
+</div>
+</div>
+
+
+<div class="col-lg-4 col-md-6 feature-col">
+<div class="services">
+
+<div class="icon">
+<span class="fa fa-users"></span>
+</div>
+
+<div class="media-body">
+<h3>1,000+ Civil Workforce</h3>
+<p>
+Our experienced civil workforce supports strong on-site productivity and timely project execution.
+</p>
+</div>
+
+</div>
+</div>
+
+
+<div class="col-lg-4 col-md-6 feature-col">
+<div class="services">
+
+<div class="icon">
+<span class="fa fa-handshake-o"></span>
+</div>
+
+<div class="media-body">
+<h3>Dedicated To Our Clients</h3>
+<p>
+We provide personalized construction solutions tailored to your space, requirements and budget.
+</p>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="section-padding" id="about-section">
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-6">
+<div class="about-wrap" style="background-image:url('about.png');">
+<div class="icon">
+<span class="fa fa-building"></span>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="about-content">
+
+<span class="subheading">WELCOME TO DEV CONSTRUCTION</span>
+
+<h2>Dev Construction Company</h2>
+
+<h3>Building spaces with quality, expertise and a dedicated civil team.</h3>
+
+<p>
+Dev Construction Company offers end-to-end construction, home renovation, interior design, Vastu consultation and vertical or horizontal extensions in Bangalore.
+</p>
+
+<p>
+Our 1,000+ civil workforce helps us manage multiple site activities with a focus on productivity, quality and customer satisfaction.
+</p>
+
+<a href="about.html" class="btn btn-primary">DISCOVER MORE</a>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- INTRO BANNER -->
+
+<section class="ftco-intro">
+<div class="container">
+
+<div class="img text-center" style="background-image:url('images/bg_2.jpg');">
+
+<div class="overlay"></div>
+
+<h2>Providing Personalized and High Quality Services</h2>
+
+<p>From new construction to home transformations, we help bring your vision to life.</p>
+
+<a href="contact.html" class="btn btn-primary">REQUEST A QUOTE</a>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- SERVICES SECTION -->
+
+<section class="section-padding bg-half-light">
+<div class="container">
+
+<div class="row justify-content-center mb-5">
+<div class="col-md-8 text-center heading-section">
+
+<span class="subheading">WHAT WE DO</span>
+
+<h2>Our Construction &amp; Home Services</h2>
+
+<p>Complete solutions for building, transforming and improving your spaces.</p>
+
+</div>
+</div>
+
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+<div class="services-wrap">
+<div class="img" style="background-image:url('services-1.png');"></div>
+<div class="text">
+<div class="icon"><span class="fa fa-home"></span></div>
+<h2>Renovation</h2>
+<p>Transform your existing home with planned renovations, remodeling and structural improvements.</p>
+<a href="services.html" class="btn-custom">READ MORE →</a>
+</div>
+</div>
+</div>
+
+
+<div class="col-md-4 mb-4">
+<div class="services-wrap">
+<div class="img" style="background-image:url('services-2.png');"></div>
+<div class="text">
+<div class="icon"><span class="fa fa-building"></span></div>
+<h2>Construction</h2>
+<p>From foundation to finishing, we manage residential construction with a dedicated civil team.</p>
+<a href="services.html" class="btn-custom">READ MORE →</a>
+</div>
+</div>
+</div>
+
+
+<div class="col-md-4 mb-4">
+<div class="services-wrap">
+<div class="img" style="background-image:url('services-3.png');"></div>
+<div class="text">
+<div class="icon"><span class="fa fa-paint-brush"></span></div>
+<h2>Interior Design</h2>
+<p>Create functional, elegant interiors tailored to your lifestyle and available space.</p>
+<a href="services.html" class="btn-custom">READ MORE →</a>
+</div>
+</div>
+</div>
+
+
+<div class="col-md-4 mb-4">
+<div class="services-wrap">
+<div class="img" style="background-image:url('services-4.png');"></div>
+<div class="text">
+<div class="icon"><span class="fa fa-compass"></span></div>
+<h2>Vastu Consultation</h2>
+<p>Plan spaces with Vastu principles for balanced and harmonious living.</p>
+<a href="services.html" class="btn-custom">READ MORE →</a>
+</div>
+</div>
+</div>
+
+
+<div class="col-md-4 mb-4">
+<div class="services-wrap">
+<div class="img" style="background-image:url('services-5.png');"></div>
+<div class="text">
+<div class="icon"><span class="fa fa-plus-square"></span></div>
+<h2>Home Extension</h2>
+<p>Expand your home with vertical or horizontal extensions designed around your needs.</p>
+<a href="services.html" class="btn-custom">READ MORE →</a>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- WORKFORCE SECTION -->
+
+<section class="ftco-counter">
+<div class="img image-overlay" style="background-image:url('images/about-3.jpg');"></div>
+
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-md-6">
+<div class="heading-section">
+
+<span class="subheading">DEV CONSTRUCTION COMPANY</span>
+
+<h2>A Strong Team Behind Every Project</h2>
+
+<h4>Our civil workforce supports efficient execution across construction sites.</h4>
+
+<p>
+We focus on organized site operations, experienced teams and quality-driven project execution to deliver reliable construction solutions.
+</p>
+
+</div>
+</div>
+
+
+<div class="col-md-6">
+
+<div class="block-18 bg-primary">
+<div class="icon">
+<span class="fa fa-users"></span>
+</div>
+<div class="text">
+<strong class="number" data-number="1000">1000+</strong>
+<span>Civil Workforce</span>
+</div>
+</div>
+
+<div class="block-18">
+<div class="icon">
+<span class="fa fa-building"></span>
+</div>
+<div class="text">
+<strong class="number" data-number="5">5</strong>
+<span>Core Services</span>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="ftco-footer">
+
+<div class="container pb-5">
+<div class="row">
+
+<div class="col-lg-3 col-md-6 mb-4">
+<h2>About Dev</h2>
+<p>Dev Construction Company provides construction, renovation, interior design, Vastu and home extension services in Bangalore.</p>
+
+<div class="ftco-footer-social">
+<a href="#"><span class="fa fa-facebook"></span></a>
+<a href="#"><span class="fa fa-instagram"></span></a>
+</div>
+</div>
+
+
+<div class="col-lg-3 col-md-6 mb-4">
+<h2>Quick Links</h2>
+<ul class="list-unstyled">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="project.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+
+
+<div class="col-lg-3 col-md-6 mb-4">
+
+    <div class="ftco-footer-widget">
+
+        <h2>Our Location</h2>
+
+        <p style="color:#c5c5c5; margin-bottom:15px;">
+            Visit us in Bangalore. Find our location on Google Maps.
+        </p>
+
+        <div style="
+            border:3px solid #c99b54;
+            border-radius:8px;
+            overflow:hidden;
+            box-shadow:0 8px 25px rgba(0,0,0,0.2);
+            transition:0.3s;
+        ">
+
+            <iframe
+                src="https://www.google.com/maps?q=Bangalore,Karnataka&output=embed"
+                width="100%"
+                height="200"
+                style="border:0; display:block;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Bangalore+Karnataka"
+           target="_blank"
+           style="
+           display:inline-block;
+           margin-top:15px;
+           color:#c99b54;
+           font-weight:600;
+           font-size:13px;
+           ">
+            <i class="fa fa-map-marker"></i>
+            View on Google Maps →
+        </a>
+
+    </div>
+
+</div>
+
+
+<div class="col-lg-3 col-md-6 mb-4">
+<h2>Contact Us</h2>
+<p><span class="fa fa-map-marker"></span> Bangalore, Karnataka</p>
+<p><span class="fa fa-phone"></span> +91 831 731 5547</p>
+<p><span class="fa fa-envelope"></span> Add your email address</p>
+</div>
+
+</div>
+</div>
+
+
+<div class="container-fluid bg-primary">
+<div class="container">
+<div class="row">
+<div class="col-md-12 py-3">
+<p class="mb-0">
+Copyright &copy; <script>document.write(new Date().getFullYear());</script>
+Dev Construction Company. All rights reserved.
+</p>
+</div>
+</div>
+</div>
+</div>
+
+</footer>
+
+
+<!-- ENQUIRY MODAL -->
+
+<div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog">
+
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 style="color:white;">Request A Quote</h5>
+<button type="button" class="close" data-dismiss="modal">
+<span style="color:white;">&times;</span>
+</button>
+</div>
+
+<div class="modal-body p-4">
+
+<form action="#" class="appointment-form">
+
+<h3>Let's Discuss Your Project</h3>
+
+<div class="form-group">
+<input type="text" class="form-control" placeholder="Your Name" required>
+</div>
+
+<div class="form-group">
+<input type="tel" class="form-control" placeholder="Phone Number" required>
+</div>
+
+<div class="form-group">
+<input type="email" class="form-control" placeholder="Email Address">
+</div>
+
+<div class="form-group">
+<select class="form-control" required>
+<option value="">Select Your Service</option>
+<option>Construction</option>
+<option>Renovation</option>
+<option>Interior Design</option>
+<option>Vastu Consultation</option>
+<option>Home Extension</option>
+<option>Other Services</option>
+</select>
+</div>
+
+<div class="form-group">
+<textarea class="form-control" placeholder="Tell us about your project"></textarea>
+</div>
+
+<button type="submit" class="btn btn-primary">SUBMIT ENQUIRY</button>
+
+</form>
+
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery-migrate-3.0.1.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/jquery.waypoints.min.js"></script>
+<script src="js/jquery.stellar.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/jquery.magnific-popup.min.js"></script>
+<script src="js/jquery.animateNumber.min.js"></script>
+<script src="js/scrollax.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

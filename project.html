@@ -1,0 +1,1399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Projects | Dev Construction</title>
+<meta name="description" content="Explore completed projects by Dev Construction in Bangalore. Discover our work, creativity and commitment to quality.">
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+:root {
+    --ra-navy: #111923;
+    --ra-dark: #171e29;
+    --ra-gold: #c99b54;
+    --ra-gold-light: #e0b875;
+    --ra-text: #69717c;
+    --ra-light: #f6f7f9;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--ra-dark);
+    background: #fff;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+/* TOP BAR */
+
+.ra-topbar {
+    background: var(--ra-navy);
+    color: #fff;
+    padding: 9px 0;
+    font-size: 12px;
+}
+
+.ra-topbar .fa-paper-plane {
+    color: var(--ra-gold);
+    margin-right: 8px;
+}
+
+.ra-social {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+}
+
+.ra-social a {
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 50%;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .3s;
+}
+
+.ra-social a:hover {
+    background: var(--ra-gold);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.ra-top-inquire {
+    display: inline-block;
+    background: var(--ra-gold);
+    color: #fff;
+    padding: 10px 22px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.ra-top-inquire:hover {
+    background: #fff;
+    color: var(--ra-navy);
+}
+
+/* BRAND HEADER */
+
+.ra-brand-header {
+    background: #fff;
+    padding: 22px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.ra-brand-name {
+    display: inline-block;
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    color: var(--ra-navy);
+}
+
+.ra-brand-name small {
+    display: block;
+    font-family: 'Roboto', sans-serif;
+    font-size: 10px;
+    color: var(--ra-gold);
+    letter-spacing: 3px;
+    margin-top: 7px;
+    font-weight: 700;
+}
+
+.ra-header-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.ra-header-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    background: #f7f2e9;
+    color: var(--ra-gold);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    transition: .3s;
+}
+
+.ra-header-info:hover .ra-header-icon {
+    background: var(--ra-gold);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.ra-header-info p {
+    margin: 0;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.ra-header-info strong {
+    display: block;
+    color: var(--ra-navy);
+    font-size: 14px;
+}
+
+/* NAVIGATION */
+
+.ra-navbar {
+    background: #07152f;
+    position: relative;
+    z-index: 100;
+    padding: 0;
+}
+
+.ra-navbar .navbar-nav .nav-link {
+    color: #fff !important;
+    padding: 23px 19px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.ra-navbar .navbar-nav .nav-link:hover,
+.ra-navbar .navbar-nav .active .nav-link {
+    background: var(--ra-gold);
+    color: #fff !important;
+}
+
+.ra-navbar .navbar-toggler {
+    color: #fff;
+    border: 1px solid var(--ra-gold);
+    padding: 9px 14px;
+}
+
+.ra-nav-inquire {
+    color: var(--ra-gold) !important;
+    border: 1px solid var(--ra-gold);
+    padding: 11px 18px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.ra-nav-inquire:hover {
+    background: var(--ra-gold);
+    color: #fff !important;
+}
+
+/* HERO SECTION */
+
+.ra-project-hero {
+    min-height: 430px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(8,17,30,.92), rgba(8,17,30,.65), rgba(8,17,30,.25)),
+        url('images/bg_2.jpg') center/cover no-repeat;
+    overflow: hidden;
+}
+
+.ra-project-hero:after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 30%;
+    height: 5px;
+    background: var(--ra-gold);
+}
+
+.ra-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 75px 0;
+}
+
+.ra-hero-label {
+    color: var(--ra-gold-light);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.ra-hero-label:before {
+    content: "";
+    display: inline-block;
+    width: 35px;
+    height: 2px;
+    background: var(--ra-gold);
+    margin: 0 12px 4px 0;
+}
+
+.ra-project-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 62px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.ra-project-hero h1 span {
+    color: var(--ra-gold-light);
+}
+
+.ra-project-hero p {
+    max-width: 560px;
+    color: rgba(255,255,255,.82);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.ra-breadcrumb {
+    margin-top: 27px;
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.ra-breadcrumb a {
+    color: var(--ra-gold-light);
+}
+
+.ra-breadcrumb i {
+    margin: 0 12px;
+    color: var(--ra-gold);
+}
+
+/* INTRODUCTION */
+
+.ra-project-intro {
+    padding: 85px 0 45px;
+    text-align: center;
+    background: #fff;
+}
+
+.ra-section-tag {
+    display: block;
+    color: var(--ra-gold);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.ra-section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 800;
+    color: var(--ra-navy);
+    margin-bottom: 17px;
+}
+
+.ra-section-description {
+    max-width: 680px;
+    margin: auto;
+    color: var(--ra-text);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.ra-heading-line {
+    width: 55px;
+    height: 3px;
+    background: var(--ra-gold);
+    margin: 24px auto 0;
+}
+
+/* PROJECT GALLERY */
+
+.ra-gallery-section {
+    padding: 35px 0 100px;
+    background: #fff;
+}
+
+.ra-gallery-container {
+    width: 90%;
+    max-width: 1280px;
+    margin: auto;
+}
+
+.ra-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.ra-gallery-card {
+    position: relative;
+    background: #fff;
+    overflow: hidden;
+    border-radius: 5px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.08);
+    transition: .4s ease;
+}
+
+.ra-gallery-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.15);
+}
+
+.ra-gallery-image {
+    height: 310px;
+    position: relative;
+    overflow: hidden;
+    background: #e9e9e9;
+    cursor: pointer;
+}
+
+.ra-gallery-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.ra-gallery-card:hover .ra-gallery-image img {
+    transform: scale(1.09);
+}
+
+.ra-gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 22px;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,.78),
+        rgba(0,0,0,.05) 75%
+    );
+    opacity: .9;
+    transition: .4s;
+}
+
+.ra-gallery-card:hover .ra-gallery-overlay {
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,.88),
+        rgba(0,0,0,.15)
+    );
+}
+
+.ra-gallery-number {
+    align-self: flex-start;
+    background: var(--ra-gold);
+    color: #fff;
+    padding: 8px 12px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ra-gallery-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ra-gallery-bottom h3 {
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.ra-gallery-zoom {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 50%;
+    background: var(--ra-gold);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+    transition: .3s;
+}
+
+.ra-gallery-card:hover .ra-gallery-zoom {
+    background: #fff;
+    color: var(--ra-navy);
+    transform: rotate(45deg);
+}
+
+/* IMAGE PREVIEW MODAL */
+
+.ra-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0,0,0,.93);
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.ra-lightbox.active {
+    display: flex;
+}
+
+.ra-lightbox-inner {
+    position: relative;
+    max-width: 1000px;
+    width: 100%;
+    text-align: center;
+    animation: raLightboxOpen .3s ease;
+}
+
+@keyframes raLightboxOpen {
+    from {
+        opacity: 0;
+        transform: scale(.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.ra-lightbox-image {
+    max-width: 100%;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.ra-lightbox-caption {
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-top: 17px;
+}
+
+.ra-lightbox-close {
+    position: absolute;
+    top: -42px;
+    right: 0;
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255,255,255,.5);
+    border-radius: 50%;
+    background: transparent;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.ra-lightbox-close:hover {
+    background: var(--ra-gold);
+    border-color: var(--ra-gold);
+}
+
+/* CONTACT CTA */
+
+.ra-project-cta {
+    position: relative;
+    padding: 65px 0;
+    background: var(--ra-navy);
+    overflow: hidden;
+}
+
+.ra-project-cta h2 {
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.ra-project-cta p {
+    color: #c0c6ce;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.ra-cta-button {
+    display: inline-block;
+    background: var(--ra-gold);
+    color: #fff;
+    padding: 15px 27px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.ra-cta-button:hover {
+    background: #fff;
+    color: var(--ra-navy);
+    transform: translateY(-4px);
+}
+
+/* FOOTER */
+
+.ra-footer {
+    background: #101720;
+    padding-top: 70px;
+    color: #aeb5bf;
+}
+
+.ra-footer-widget {
+    margin-bottom: 35px;
+}
+
+.ra-footer-widget h3 {
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.ra-footer-widget p {
+    color: #aeb5bf;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.ra-footer-widget ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ra-footer-widget ul li {
+    margin-bottom: 13px;
+}
+
+.ra-footer-widget ul li a {
+    color: #aeb5bf;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.ra-footer-widget ul li a:hover {
+    color: var(--ra-gold);
+    padding-left: 5px;
+}
+
+.ra-footer-widget ul li a i {
+    color: var(--ra-gold);
+    margin-right: 8px;
+}
+
+.ra-footer-social {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.ra-footer-social a {
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    transition: .3s;
+}
+
+.ra-footer-social a:hover {
+    background: var(--ra-gold);
+    border-color: var(--ra-gold);
+    color: #fff;
+}
+
+.ra-footer-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.ra-footer-contact li i {
+    color: var(--ra-gold);
+    margin-top: 5px;
+}
+
+.ra-footer-bottom {
+    background: var(--ra-gold);
+    color: #fff;
+    padding: 17px 0;
+    text-align: center;
+    font-size: 12px;
+}
+
+.ra-footer-bottom p {
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .ra-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .ra-gallery-image {
+        height: 280px;
+    }
+
+    .ra-project-hero h1 {
+        font-size: 50px;
+    }
+
+    .ra-navbar .navbar-collapse {
+        background: #07152f;
+        padding: 12px;
+    }
+
+    .ra-navbar .navbar-nav .nav-link {
+        padding: 13px 15px;
+    }
+
+    .ra-nav-inquire {
+        display: inline-block;
+        margin: 10px 0;
+    }
+
+    .ra-header-info {
+        margin-top: 12px;
+    }
+}
+
+@media (max-width: 767px) {
+    .ra-topbar {
+        text-align: center;
+    }
+
+    .ra-topbar .ra-social {
+        margin: 10px 0;
+    }
+
+    .ra-brand-header {
+        text-align: center;
+    }
+
+    .ra-brand-name {
+        font-size: 31px;
+    }
+
+    .ra-header-info {
+        justify-content: center;
+        margin-top: 18px;
+        text-align: left;
+    }
+
+    .ra-project-hero {
+        min-height: 360px;
+    }
+
+    .ra-project-hero h1 {
+        font-size: 40px;
+    }
+
+    .ra-project-hero p {
+        font-size: 13px;
+    }
+
+    .ra-project-intro {
+        padding: 65px 0 35px;
+    }
+
+    .ra-section-heading {
+        font-size: 33px;
+    }
+
+    .ra-gallery-container {
+        width: 92%;
+    }
+
+    .ra-gallery-image {
+        height: 260px;
+    }
+
+    .ra-gallery-bottom h3 {
+        font-size: 17px;
+    }
+
+    .ra-project-cta {
+        text-align: center;
+    }
+
+    .ra-project-cta h2 {
+        font-size: 28px;
+    }
+
+    .ra-cta-button {
+        margin-top: 25px;
+    }
+}
+
+@media (max-width: 575px) {
+    .ra-gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .ra-gallery-image {
+        height: 300px;
+    }
+
+    .ra-gallery-bottom h3 {
+        font-size: 20px;
+    }
+
+    .ra-lightbox {
+        padding: 15px;
+    }
+
+    .ra-lightbox-image {
+        max-height: 70vh;
+    }
+
+    .ra-project-hero h1 {
+        font-size: 35px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ra-gallery-card,
+    .ra-gallery-image img,
+    .ra-gallery-overlay,
+    .ra-gallery-zoom {
+        transition: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="ra-topbar">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-4 text-center text-md-left">
+                <span>
+                    <i class="fa fa-paper-plane"></i>
+                    Bangalore | Dev Construction
+                </span>
+            </div>
+
+            <div class="col-md-4">
+                <div class="ra-social">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa fa-facebook"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa fa-instagram"></i>
+                    </a>
+                    <a href="" target="_blank" rel="noopener" aria-label="YouTube">
+                        <i class="fa fa-youtube-play"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 text-center text-md-right">
+                <a href="contact.html" class="ra-top-inquire">
+                    INQUIRE NOW
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- BRAND HEADER -->
+
+<div class="ra-brand-header">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-4 col-md-4">
+                <a href="index.html" class="ra-brand-name">
+                    DEV
+                    <small>CONSTRUCTION</small>
+                </a>
+            </div>
+
+            <div class="col-lg-4 col-md-4">
+                <div class="ra-header-info">
+                    <div class="ra-header-icon">
+                        <i class="fa fa-phone"></i>
+                    </div>
+                    <p>
+                        <strong>Call Us</strong>
+                        Speak with our team<br>
+                        +91 831 731 5547
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-4">
+                <div class="ra-header-info">
+                    <div class="ra-header-icon">
+                        <i class="fa fa-map-marker"></i>
+                    </div>
+                    <p>
+                        <strong>Our Location</strong>
+                        Bangalore, Karnataka
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar navbar-expand-lg navbar-dark ra-navbar">
+    <div class="container">
+
+        <button class="navbar-toggler" type="button"
+                data-toggle="collapse" data-target="#raNavigation"
+                aria-controls="raNavigation" aria-expanded="false"
+                aria-label="Toggle navigation">
+            <i class="fa fa-bars"></i> Menu
+        </button>
+
+        <div class="collapse navbar-collapse" id="raNavigation">
+
+            <ul class="navbar-nav mr-auto">
+
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">HOME</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">ABOUT</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="services.html" class="nav-link">SERVICES</a>
+                </li>
+
+                <li class="nav-item active">
+                    <a href="project.html" class="nav-link">PROJECTS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">CONTACT</a>
+                </li>
+
+            </ul>
+
+            <a href="contact.html" class="ra-nav-inquire">
+                LET'S TALK
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="ra-project-hero">
+    <div class="container">
+
+        <div class="ra-hero-content">
+
+            <span class="ra-hero-label">
+                OUR WORK &amp; EXPERTISE
+            </span>
+
+            <h1>
+                Spaces That<br>
+                <span>Inspire Living.</span>
+            </h1>
+
+            <p>
+                Discover the work, creativity and dedication behind
+                every project. Explore the spaces brought to life
+                through thoughtful planning and quality execution.
+            </p>
+
+            <div class="ra-breadcrumb">
+                <a href="index.html">HOME</a>
+                <i class="fa fa-angle-right"></i>
+                <span>OUR PROJECTS</span>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+
+<section class="ra-project-intro">
+    <div class="container">
+
+        <span class="ra-section-tag">
+            OUR PORTFOLIO
+        </span>
+
+        <h2 class="ra-section-heading">
+            Explore Our Projects
+        </h2>
+
+        <p class="ra-section-description">
+            Every project tells a story of vision, creativity and
+            commitment. Take a look at our collection of completed
+            work and discover the attention to detail behind every space.
+        </p>
+
+        <div class="ra-heading-line"></div>
+
+    </div>
+</section>
+
+<!-- ONE COMPLETE PROJECT GALLERY -->
+
+<section class="ra-gallery-section">
+    <div class="ra-gallery-container">
+
+        <div class="ra-gallery-grid">
+
+            <!-- PROJECT 01 -->
+
+            <div class="ra-gallery-card">
+                <div class="ra-gallery-image"
+                     data-image="images/01.jpg"
+                     data-caption="Project 01">
+
+                    <img src="images/01.jpg"
+                         alt="project 1"
+                         loading="lazy">
+
+                    <div class="ra-gallery-overlay">
+                        <span class="ra-gallery-number">01 / PROJECT</span>
+
+                        <div class="ra-gallery-bottom">
+                            <h3>Project 01</h3>
+                            <span class="ra-gallery-zoom">
+                                <i class="fa fa-plus"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 02 -->
+
+            <div class="ra-gallery-card">
+                <div class="ra-gallery-image"
+                     data-image="images/02.jpg"
+                     data-caption="Project 02">
+
+                    <img src="images/02.jpg"
+                         alt="project 2"
+                         loading="lazy">
+
+                    <div class="ra-gallery-overlay">
+                        <span class="ra-gallery-number">02 / PROJECT</span>
+
+                        <div class="ra-gallery-bottom">
+                            <h3>Project 02</h3>
+                            <span class="ra-gallery-zoom">
+                                <i class="fa fa-plus"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 03 -->
+
+            <div class="ra-gallery-card">
+                <div class="ra-gallery-image"
+                     data-image="images/03.jpg"
+                     data-caption="Project 03">
+
+                    <img src="images/03.jpg"
+                         alt="project 3"
+                         loading="lazy">
+
+                    <div class="ra-gallery-overlay">
+                        <span class="ra-gallery-number">03 / PROJECT</span>
+
+                        <div class="ra-gallery-bottom">
+                            <h3>Project 03</h3>
+                            <span class="ra-gallery-zoom">
+                                <i class="fa fa-plus"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 04 -->
+
+            <div class="ra-gallery-card">
+                <div class="ra-gallery-image"
+                     data-image="images/04.jpg"
+                     data-caption="Project 04">
+
+                    <img src="images/04.jpg"
+                         alt="project 4"
+                         loading="lazy">
+
+                    <div class="ra-gallery-overlay">
+                        <span class="ra-gallery-number">04 / PROJECT</span>
+
+                        <div class="ra-gallery-bottom">
+                            <h3>Project 04</h3>
+                            <span class="ra-gallery-zoom">
+                                <i class="fa fa-plus"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 05 -->
+
+            <div class="ra-gallery-card">
+                <div class="ra-gallery-image"
+                     data-image="images/05.jpg"
+                     data-caption="Project 05">
+
+                    <img src="images/05.jpg"
+                         alt="project 5"
+                         loading="lazy">
+
+                    <div class="ra-gallery-overlay">
+                        <span class="ra-gallery-number">05 / PROJECT</span>
+
+                        <div class="ra-gallery-bottom">
+                            <h3>Project 05</h3>
+                            <span class="ra-gallery-zoom">
+                                <i class="fa fa-plus"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 06 -->
+
+            <div class="ra-gallery-card">
+                <div class="ra-gallery-image"
+                     data-image="images/06.jpg"
+                     data-caption="Project 06">
+
+                    <img src="images/06.jpg"
+                         alt="Dev Construction completed project 6"
+                         loading="lazy">
+
+                    <div class="ra-gallery-overlay">
+                        <span class="ra-gallery-number">06 / PROJECT</span>
+
+                        <div class="ra-gallery-bottom">
+                            <h3>Project 06</h3>
+                            <span class="ra-gallery-zoom">
+                                <i class="fa fa-plus"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- IMAGE PREVIEW -->
+
+<div class="ra-lightbox" id="raLightbox"
+     role="dialog" aria-modal="true"
+     aria-label="Project image preview">
+
+    <div class="ra-lightbox-inner">
+
+        <button type="button" class="ra-lightbox-close"
+                id="raLightboxClose"
+                aria-label="Close image preview">
+            &times;
+        </button>
+
+        <img src="" alt="Project preview"
+             class="ra-lightbox-image"
+             id="raLightboxImage">
+
+        <div class="ra-lightbox-caption"
+             id="raLightboxCaption">
+        </div>
+
+    </div>
+</div>
+
+<!-- CONTACT CTA -->
+
+<section class="ra-project-cta">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-8">
+                <h2>Have a Project in Mind?</h2>
+
+                <p>
+                    Let's discuss your ideas and create a space
+                    that reflects your vision.
+                </p>
+            </div>
+
+            <div class="col-lg-4 text-lg-right">
+                <a href="contact.html" class="ra-cta-button">
+                    CONTACT OUR TEAM
+                    <i class="fa fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="ra-footer">
+    <div class="container pb-4">
+        <div class="row">
+
+            <!-- ABOUT -->
+
+            <div class="col-lg-3 col-md-6">
+                <div class="ra-footer-widget">
+
+                    <h3>Dev Construction</h3>
+
+                    <p>
+                        Dev Constructionis committed to creating
+                        thoughtful spaces through quality planning,
+                        design and execution in Bangalore.
+                    </p>
+
+                    <div class="ra-footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa fa-facebook"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa fa-instagram"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- QUICK LINKS -->
+
+            <div class="col-lg-3 col-md-6">
+                <div class="ra-footer-widget">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="index.html"><i class="fa fa-angle-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fa fa-angle-right"></i> About Us</a></li>
+                        <li><a href="services.html"><i class="fa fa-angle-right"></i> Services</a></li>
+                        <li><a href="project.html"><i class="fa fa-angle-right"></i> Projects</a></li>
+                        <li><a href="contact.html"><i class="fa fa-angle-right"></i> Contact</a></li>
+                    </ul>
+
+                </div>
+            </div>
+
+            
+<div class="col-lg-3 col-md-6 mb-4">
+
+    <div class="ftco-footer-widget">
+
+        <h2>Our Location</h2>
+
+        <p style="color:#c5c5c5; margin-bottom:15px;">
+            Visit us in Bangalore. Find our location on Google Maps.
+        </p>
+
+        <div style="
+            border:3px solid #c99b54;
+            border-radius:8px;
+            overflow:hidden;
+            box-shadow:0 8px 25px rgba(0,0,0,0.2);
+            transition:0.3s;
+        ">
+
+            <iframe
+                src="https://www.google.com/maps?q=Bangalore,Karnataka&output=embed"
+                width="100%"
+                height="200"
+                style="border:0; display:block;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Bangalore+Karnataka"
+           target="_blank"
+           style="
+           display:inline-block;
+           margin-top:15px;
+           color:#c99b54;
+           font-weight:600;
+           font-size:13px;
+           ">
+            <i class="fa fa-map-marker"></i>
+            View on Google Maps →
+        </a>
+
+    </div>
+
+</div>
+
+            <!-- CONTACT -->
+
+            <div class="col-lg-3 col-md-6">
+                <div class="ra-footer-widget">
+
+                    <h3>Have Questions?</h3>
+
+                    <ul class="ra-footer-contact">
+
+                        <li>
+                            <i class="fa fa-map-marker"></i>
+                            <span>Bangalore, Karnataka, India</span>
+                        </li>
+
+                        <li>
+                            <i class="fa fa-phone"></i>
+                            <span>+91 831 731 5547</span>
+                        </li>
+
+
+                    </ul>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="ra-footer-bottom">
+        <div class="container">
+            <p>
+                Copyright &copy; <span id="raCurrentYear"></span>
+                Dev Construction. All Rights Reserved.
+            </p>
+        </div>
+    </div>
+
+</footer>
+
+<!-- SCRIPTS -->
+
+<script src="js/jquery.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/main.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const lightbox = document.getElementById("raLightbox");
+    const lightboxImage = document.getElementById("raLightboxImage");
+    const lightboxCaption = document.getElementById("raLightboxCaption");
+    const closeButton = document.getElementById("raLightboxClose");
+
+    const galleryImages = document.querySelectorAll(".ra-gallery-image");
+
+    function openLightbox(imagePath, caption) {
+        lightboxImage.src = imagePath;
+        lightboxCaption.textContent = caption;
+        lightbox.classList.add("active");
+        document.body.style.overflow = "hidden";
+        closeButton.focus();
+    }
+
+    function closeLightbox() {
+        lightbox.classList.remove("active");
+        lightboxImage.src = "";
+        document.body.style.overflow = "";
+    }
+
+    galleryImages.forEach(function (item) {
+
+        item.addEventListener("click", function () {
+
+            const imagePath = item.getAttribute("data-image");
+            const caption = item.getAttribute("data-caption");
+
+            openLightbox(imagePath, caption);
+
+        });
+
+    });
+
+    closeButton.addEventListener("click", closeLightbox);
+
+    lightbox.addEventListener("click", function (event) {
+        if (event.target === lightbox) {
+            closeLightbox();
+        }
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && lightbox.classList.contains("active")) {
+            closeLightbox();
+        }
+    });
+
+    document.getElementById("raCurrentYear").textContent =
+        new Date().getFullYear();
+
+});
+</script>
+
+</body>
+</html>
